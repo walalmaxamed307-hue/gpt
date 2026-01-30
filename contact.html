@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <style>
+        /* CONTACT PAGE STYLE */
+.contact-page {
+  max-width: 820px;
+  margin: 60px auto;
+  padding: 32px;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.08);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.contact-page h1 {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 18px;
+  color: #0a2fea;
+}
+
+.contact-intro {
+  text-align: center;
+  font-size: 16px;
+  line-height: 1.9;
+  color: #444;
+  margin-bottom: 40px;
+}
+
+.contact-box {
+  display: flex;
+  gap: 22px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.contact-item {
+  width: 260px;
+  text-decoration: none;
+  padding: 22px 20px;
+  border-radius: 14px;
+  background: #f8f9fb;
+  text-align: center;
+  transition: all 0.3s ease;
+  color: #111;
+}
+
+.contact-item span {
+  display: block;
+  font-size: 18px;
+  font-weight: bold;
+  margin-top: 6px;
+  margin-bottom: 6px;
+}
+
+.contact-item small {
+  font-size: 14px;
+  color: #555;
+}
+
+.contact-item:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.14);
+}
+
+.contact-item.email {
+  border-top: 4px solid #d70f0f;
+}
+
+.contact-item.whatsapp {
+  border-top: 4px solid #25d366;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .contact-page {
+    margin: 30px 15px;
+    padding: 22px;
+  }
+
+  .contact-page h1 {
+    font-size: 26px;
+  }
+
+  .contact-item {
+    width: 80% ;
+  }
+}
+    </style>
+</head>
+<body>
+    <section class="contact-page">
+  <h1>Nala Soo Xiriir</h1>
+
+  <p class="contact-intro">
+    Haddii aad qabto su’aal, talo, ama aad rabto inaad nala wadaagto fikrad
+    ku saabsan website-kan, fadlan nagala soo xiriir mid ka mid ah
+    hababka hoose. Fariintaadu si toos ah ayay noo soo gaari doontaa.
+  </p>
+
+  <div class="contact-box">
+    <!-- Email -->
+    <a
+      href="mailto:walalmaxamed307@gmail.com?subject=Fariin%20Ka%20Imaneysa%20Somali%20Tech%20Blog"
+      class="contact-item email"
+    >
+      📧
+      <span>Email</span>
+      <small>walalmaxamed307@gmail.com</small>
+    </a>
+
+    <!-- WhatsApp -->
+    <a
+      href="https://wa.me/252628561611?text=Salaan,%20waxaan%20kala%20xiriirayaa%20Somali%20Tech%20Blog"
+      target="_blank"
+      class="contact-item whatsapp"
+    >
+      💬
+      <span>WhatsApp</span>
+      <small>+252 628 561 611</small>
+    </a>
+  </div>
+</section>
+</body>
+</html>
